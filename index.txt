@@ -1,4 +1,4 @@
-FEATURE: This line is from the conflict branch.
+MASTER: This is the master version.
 
 
 
