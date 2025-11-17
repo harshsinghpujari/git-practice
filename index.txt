@@ -1,3 +1,5 @@
+This is the text from Master branch.
+
 Hello git
 again
 
