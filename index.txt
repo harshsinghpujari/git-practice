@@ -1,4 +1,5 @@
-MASTER: This line is from the master branch.
+FEATURE: This line is from the conflict branch.
+
 
 
 Hello git
