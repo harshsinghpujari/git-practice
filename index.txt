@@ -1,4 +1,4 @@
-This is the text from Master branch.
+This is text from feature-conflict branch
 
 Hello git
 again
